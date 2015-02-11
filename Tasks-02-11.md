@@ -3,7 +3,7 @@ Please work on these tasks for next week. Check off tasks as you complete them.
 ## Task List ##
 
 - [ ] Assigned to @sjengle
-  - [ ] Setup Github repository
+  - [x] Setup Github repository
   - [ ] Setup Report and Task templates
   - [ ] Add links to visualization conferences/workshops
 - [ ] Assigned to @Azure22
