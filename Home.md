@@ -1,6 +1,6 @@
 ## Expectations
 
-We will meet weekly on Wednesdays from 2:00pm to 3:00pm. Please update the status of assigned tasks and prepare a weekly report before each meeting. See [[Report 02/18|Report-02-18]] for a weekly report template.
+We will meet weekly on Wednesdays from 2:00pm to 3:00pm. Please update the status of assigned tasks and prepare a weekly report before each meeting. See [[Report 02/11|Report-02-11]] for a weekly report template.
 
 Please plan to spend approximately 10 to 20 hours total per week on this course. 
 
@@ -12,7 +12,7 @@ Please plan to spend approximately 10 to 20 hours total per week on this course.
 |:--------:|:---------------------:|:-----------------------------|
 | Week 01 | ~~Report~~ &bull; ~~Tasks~~ | *Pitch Presentations* |
 | Week 02 | ~~Report~~ &bull; ~~Tasks~~ | *Determine Projects and Teams* |
-| Week 03 | ~~Report~~ &bull;              [[Tasks|Tasks 02-11]] | **First Meeting** |
+| Week 03 | [[Report|Report-02-11]] &bull;              [[Tasks|Tasks 02-11]] | **First Meeting** |
 | Week 04 | [[Report|Report-02-18]] &bull; [[Tasks|Tasks-02-18]] | Decide on Data or Paper |
 | Week 05 | [[Report|Report-02-25]] &bull; [[Tasks|Tasks-02-25]] | ... |
 | Week 06 | [[Report|Report-03-04]] &bull; [[Tasks|Tasks-03-04]] | ... |
