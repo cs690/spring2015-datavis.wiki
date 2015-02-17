@@ -7,9 +7,9 @@ Please work on these tasks for next week. Check off tasks as you complete them.
   - [x] Setup Report and Task templates
   - [x] Add links to visualization conferences/workshops
 - [ ] Assigned to @Azure22
-  - [ ] Join Github repository.
-  - [ ] Choose 1 interesting dataset.
-  - [ ] Choose 1 interesting paper.
+  - [x] Join Github repository.
+  - [x] Choose 1 interesting dataset.
+  - [x] Choose 1 interesting paper.
 - [ ] Assigned to @Lulkafe
   - [ ] Join Github repository.
   - [ ] Choose 1 interesting dataset.
