@@ -30,4 +30,4 @@
 
 # Discussion #
 
-Place questions, discussion, general comments here if necessary.
+We found a list of APIs to get realtime data although we do not list them in this report.
