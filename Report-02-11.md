@@ -4,14 +4,15 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |    10 |     2 |    12 |  
-| Seimei Matsusaki |    12 |     2 |    14 |
+| Xi Han           |    10 |     3 |    12 |  
+| Seimei Matsusaki |     6 |     3 |     9 |
 
 # Group Contributions #
 
 - Attended first weekly meeting with sponsor on Wed Feb 11.
 - Meet on Thu Feb 12 to discuss potential datasets.
 - Discussed possible papers and datasets
+- Discussed what technologies can be used for the project other than D3 and Bootstrap
 
 # Individual Contributions #
 
