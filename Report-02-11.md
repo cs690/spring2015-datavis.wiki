@@ -21,8 +21,8 @@
 
 ## Seimei Matsusaki
 
-- **2 hr** Researched papers.
-- **1 hr** Setup Bootstrap and D3.
+- **4 hr** Researched papers.
+- **2 hr** Searched Interesting datasets.
 
 # Discussion #
 
