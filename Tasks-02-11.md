@@ -14,9 +14,9 @@ Please work on these tasks for next week. Check off tasks as you complete them.
   - [x] Join Github repository.
   - [x] Choose 1 interesting dataset.
   - [x] Choose 1 interesting paper.
-- [ ] Assigned to both @Azure22 and @Lulkafe
-  - [ ] Setup Github pages (with Bootstrap and D3 preferably).
-  - [ ] Prepare weekly report for next week.
+- [x] Assigned to both @Azure22 and @Lulkafe
+  - [x] Setup Github pages (with Bootstrap and D3 preferably).
+  - [x] Prepare weekly report for next week.
 
 ## Papers
 
