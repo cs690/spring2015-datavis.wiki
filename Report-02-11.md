@@ -23,7 +23,8 @@
 
 ## Seimei Matsusaki
 
-- **4 hr** **Researched papers:** The paper is found in this site [link](http://www.computer.org/csdl/trans/tg/2013/12/ttg2013122606.html)
+- **4 hr** Researched papers: 
+  The paper is found in this [site](http://www.computer.org/csdl/trans/tg/2013/12/ttg2013122606.html)
 
 - **2 hr** Searched Interesting datasets.
 - **1 hr** Learned Bootstrap
