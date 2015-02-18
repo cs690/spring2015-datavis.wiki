@@ -18,15 +18,14 @@
 
 ## Xi Han 
 
-- **6 hr** **Find interesting paper and dataset:** The paper is about improving the visualization on weather [link](http://ivi.sagepub.com/content/12/3-4/221.abstract). And the  dataset is about YouTube videos [link](http://netsg.cs.sfu.ca/youtubedata/).
-- **1 hr** **Setup Github Pages:** I create a very fundamental template about the page. We are going to put more information on it. 
+- **6 hr** **Find interesting paper and dataset: The paper is about improving the visualization on weather [link](http://ivi.sagepub.com/content/12/3-4/221.abstract). And the  dataset is about YouTube videos [link](http://netsg.cs.sfu.ca/youtubedata/).
+- **1 hr** **Setup Github Pages: created a very fundamental template about the page. We are going to put more information on it. 
 
 ## Seimei Matsusaki
 
-- **4 hr** Researched papers: 
-  The paper is found in this [site](http://www.computer.org/csdl/trans/tg/2013/12/ttg2013122606.html)
+- **4 hr** Researched papers: The paper is found in this [site](http://www.computer.org/csdl/trans/tg/2013/12/ttg2013122606.html). It suggests an approach to visualize multidimensional multivariable data.
 
-- **2 hr** Searched Interesting datasets.
+- **2 hr** Searched Interesting datasets: The link is [here](http://instagram.com/developer/realtime/#). This is a set of APIs to get realtime data from Instagram. Therefore, strictly speaking, it is not a dataset, but we can process the realtime data and use it as a dataset.
 - **1 hr** Learned Bootstrap
 
 # Discussion #
