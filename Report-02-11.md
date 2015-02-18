@@ -11,6 +11,7 @@
 
 - Attended first weekly meeting with sponsor on Wed Feb 11.
 - Meet on Thu Feb 12 to discuss potential datasets.
+- Discussed possible papers and datasets
 
 # Individual Contributions #
 
