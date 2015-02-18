@@ -10,7 +10,7 @@ Please work on these tasks for next week. Check off tasks as you complete them.
   - [x] Join Github repository.
   - [x] Choose 1 interesting dataset.
   - [x] Choose 1 interesting paper.
-- [ ] Assigned to @Lulkafe
+- [x] Assigned to @Lulkafe
   - [x] Join Github repository.
   - [x] Choose 1 interesting dataset.
   - [x] Choose 1 interesting paper.
