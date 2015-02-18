@@ -5,7 +5,7 @@
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
 | Xi Han           |    10 |     3 |    12 |  
-| Seimei Matsusaki |     6 |     3 |     9 |
+| Seimei Matsusaki |     7 |     3 |    10 |
 
 # Group Contributions #
 
@@ -25,6 +25,7 @@
 
 - **4 hr** Researched papers.
 - **2 hr** Searched Interesting datasets.
+- **1 hr** Learned Bootstrap
 
 # Discussion #
 
