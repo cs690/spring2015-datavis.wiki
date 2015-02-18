@@ -4,7 +4,7 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |    10 |     3 |    12 |  
+| Xi Han           |     7 |     3 |    10 |  
 | Seimei Matsusaki |     7 |     3 |    10 |
 
 # Group Contributions #
