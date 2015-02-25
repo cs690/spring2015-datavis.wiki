@@ -1,5 +1,3 @@
-*This is an example weekly report. Delete this line in the actual weekly reports.*
-
 # Hour Summary #
 
 | Name             | Alone | Group | Total |
