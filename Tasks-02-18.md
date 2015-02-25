@@ -8,6 +8,6 @@ We will try to implement the [GPLOM](http://www.computer.org/csdl/trans/tg/2013/
 
 ## Tasks ##
 
-- [ ] Get the website working and ready to post prototypes.
-- [ ] Create sample (and static) dataset to start working with.
-- [ ] Each person should create a basic visualization of the sample dataset in D3.
+- [x] Get the website working and ready to post prototypes.
+- [x] Create sample (and static) dataset to start working with.
+- [x] Each person should create a basic visualization of the sample dataset in D3.
