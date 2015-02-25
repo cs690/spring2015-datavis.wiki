@@ -4,14 +4,14 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |    10 |     3 |    13 |  
-| Seimei Matsusaki |    13 |     3 |    16 |
+| Xi Han           |    16 |     3 |    19 |  
+| Seimei Matsusaki |    16 |     3 |    19 |
 
 # Group Contributions #
 
 - Attended second weekly meeting with sponsor on Wed Feb 18, and decided to work on Youtube datasets and GPLOM.
 - Discussed who was going to implement barchart and scatterplot. 
-- Discussed who was goint to write which section in the specification paper.
+- Discussed who was going to write which section in the specification paper.
 - Discussed, chcked and editted what each other wrote in the paper.
 
 
@@ -19,8 +19,10 @@
 
 ## Xi Han 
 
-- **3 hr** Researched datasets.
-- **1 hr** Setup Github Pages.
+- **3 hr** Learnt the reusable charts.
+- **3 hr** Implemented a reusable scatterplot.
+- **3 hr** Setup Github Pages.
+- **7 hr** Worked on the specification report.
 
 ## Seimei Matsusaki
 
