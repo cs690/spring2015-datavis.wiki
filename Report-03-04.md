@@ -9,7 +9,7 @@
 
 # Group Contributions #
 
-- Attended the second weekly meeting with sponsor on Wed Feb 18, and decided to work on Youtube datasets and GPLOM.
+- Attended second weekly meeting with sponsor on Wed Feb 18, and decided to work on Youtube datasets and GPLOM.
 - Discussed who was going to implement barchart and scatterplot. 
 - Discussed who was goint to write which section in the specification paper.
 - Discussed, chcked and editted what each other wrote in the paper.
@@ -32,4 +32,4 @@
 # Discussion #
 
 We will need to decide how to deal with YouTube data more.
-For instance, showing 1000 bars are obviously not a good idea, especially because we try to use a matrix, not a single bar chart.
+For instance, showing 1000 bars in a barchart is obviously not a good idea, especially because we try to use a matrix which uses multiple charts.
