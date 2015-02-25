@@ -24,8 +24,8 @@
 
 ## Seimei Matsusaki
 
-- **3 hr** Read the article about reusable charts, and learned.
-- **3 hr** Implemented a barchart, using the reusable technique.
+- **3 hr** Read the article about reusable charts, and learned closure and selections.
+- **3 hr** Implemented and debugged a barchart, using the reusable technique.
 - **1 hr** Preprocessed a dataset (converted it into .csv file).
 - **9 hr** Wrote and editted the project specification report.
 
