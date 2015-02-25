@@ -4,13 +4,16 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |    10 |     2 |    12 |  
-| Seimei Matsusaki |    12 |     2 |    14 |
+| Xi Han           |    10 |     3 |    13 |  
+| Seimei Matsusaki |    13 |     3 |    16 |
 
 # Group Contributions #
 
-- Attended first weekly meeting with sponsor on Wed Feb 11.
-- Meet on Thu Feb 12 to discuss potential datasets.
+- Attended the second weekly meeting with sponsor on Wed Feb 18, and decided to work on Youtube datasets and GPLOM.
+- Discussed who was going to implement barchart and scatterplot. 
+- Discussed who was goint to write which section in the specification paper.
+- Discussed, chcked and editted what each other wrote in the paper.
+
 
 # Individual Contributions #
 
@@ -21,9 +24,12 @@
 
 ## Seimei Matsusaki
 
-- **2 hr** Researched papers.
-- **1 hr** Setup Bootstrap and D3.
+- **3 hr** Read the article about reusable charts, and learned.
+- **3 hr** Implemented a barchart, using the reusable technique.
+- **1 hr** Preprocessed a dataset (converted it into .csv file).
+- **9 hr** Wrote and editted the project specification report.
 
 # Discussion #
 
-Place questions, discussion, general comments here if necessary.
+We will need to decide how to deal with YouTube data more.
+For instance, showing 1000 bars are obviously not a good idea, especially because we try to use a matrix, not a single bar chart.
