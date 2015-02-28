@@ -2,16 +2,16 @@
 - [ ] Consider posting the specification somewhere on the website.
 
 - [ ] Write up information and link to original source and preprocessed data on the website.
-- [ ] Fix up dataset CSV.
+- [x] Fix up dataset CSV.
 
 - [ ] Fix special characters on team members page.
 - [ ] Add something to the home page.
 
 - [ ] Fix extra stroke on label text in bar chart.
 - [ ] Consider adding tooltips on hover over the bars.
-- [ ] Add in a y-axis line at the bottom.
+- [x] Add in a y-axis line at the bottom.
 - [ ] Add ability to sort the bars in the bar chart. See <http://bl.ocks.org/mbostock/3885705>.
-- [ ] Consider adding axis line labels to bar chart.
+- [x] Consider adding axis line labels to bar chart.
 
 - [ ] Add code for generating legend for colors.
 - [ ] Add hover interactivity to scatterplot as well.
