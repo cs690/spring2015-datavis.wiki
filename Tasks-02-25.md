@@ -7,10 +7,10 @@
 - [ ] Fix special characters on team members page.
 - [ ] Add something to the home page.
 
-- [ ] Fix extra stroke on label text in bar chart.
-- [ ] Consider adding tooltips on hover over the bars.
+- [x] Fix extra stroke on label text in bar chart.
+- [x] Consider adding tooltips on hover over the bars.
 - [x] Add in a y-axis line at the bottom.
-- [ ] Add ability to sort the bars in the bar chart. See <http://bl.ocks.org/mbostock/3885705>.
+- [x] Add ability to sort the bars in the bar chart. See <http://bl.ocks.org/mbostock/3885705>.
 - [x] Consider adding axis line labels to bar chart.
 
 - [ ] Add code for generating legend for colors.
