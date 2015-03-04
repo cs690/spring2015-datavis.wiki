@@ -21,11 +21,11 @@
 
 ## Seimei Matsusaki
 
-- ** 0.5 hr** Fixed y-label font bug
-- ** 0.5 hr** Fixed the dataset
-- ** 1 hr ** Added y-label and modified margins
-- ** 2.5 hr ** Implemented tooltip functionality
-- ** 3.5 hr ** Implemented sorting functionality with a checkbox
+- **0.5 hr** Fixed y-label font bug
+- **0.5 hr** Fixed the dataset
+- **1 hr** Added y-label and modified margins
+- **2.5 hr** Implemented tooltip functionality
+- **3.5 hr** Implemented sorting functionality with a checkbox
 
 # Discussion #
 
