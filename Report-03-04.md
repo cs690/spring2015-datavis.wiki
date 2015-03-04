@@ -9,6 +9,8 @@
 
 - Did third meeting with our sponsor
 - Discussed design issues about linking between two charts
+- Discussed each implementation and how it worked
+- Discussed design issues about GPLOM
 - Did small workshop on Git and Github; discussed how to use our repo.
 - Discussed the draft specification
 - Wrapped up the weekly report together, discussing and making sure each design and progress
