@@ -2,8 +2,8 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |     0 |     5 |     0 |  
-| Seimei Matsusaki |     8 |     5 |     13 |
+| Xi Han           |     0 |     4 |     0 |  
+| Seimei Matsusaki |     10 |     4 |     14 |
 
 # Group Contributions #
 
