@@ -2,7 +2,7 @@
 
 | Name             | Alone | Group | Total |
 |:-----------------|------:|------:|------:|
-| Xi Han           |     9.5 |     4 |     13.5 |  
+| Xi Han           |     10 |     4 |     14 |  
 | Seimei Matsusaki |     10 |     4 |     14 |
 
 # Group Contributions #
@@ -23,7 +23,7 @@
 - **2 hr** Added padding
 - **0.5 hr** Fixed hover and combined all codes
 - **2 hr** Did Refactoring, optimized structure
-- **3 hr** Worked on website
+- **3.5 hr** Worked on website
 
 ## Seimei Matsusaki
 
