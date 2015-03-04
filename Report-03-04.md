@@ -36,4 +36,4 @@
 
 # Discussion #
 
-Pending.
+We found that color scheme is not necessary for the scatter plot.
