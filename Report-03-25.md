@@ -36,4 +36,4 @@
 
 # Discussion #
 We discussed many issues on how to show tooltips correctly.
-We talked about the situation that categories may vary, which means we may not have enough space to put it. 
+We also talked about the situation that categories may vary, which means we may not have enough space to put it. 
