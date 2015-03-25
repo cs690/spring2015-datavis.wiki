@@ -29,10 +29,10 @@
 
 ## Seimei Matsusaki
 
-- **9.0 hr** Made the barchart to be able to accept a categorical attribute instead of accepting just a numerical one. This work includes bug fixes, removing dependencies, adding new functions and refactoring the original code
+- **8.0 hr** Made the barchart to be able to accept a categorical attribute instead of accepting just a numerical one. This work includes bug fixes, removing dependencies, adding new functions and refactoring the original code
 - **0.5 hr ** Made 4 histograms
 - **1.5 hr** Made a framework of GPLOM (making our ideas to actual code)
-- **10 hr** Integrating our charts into GPLOM. This work includes any bug fixes (e.g. coordinate issues of check boxes, selection bugs), modifying any files, and trial and errors.
+- **10 hr** Integrating our charts into GPLOM. This work includes any bug fixes (e.g. coordinate issues of check boxes, selection bugs), modifying any files, and trial and error.
 
 # Discussion #
 We figured out how to represent the linkage among barchart, scattorplot and heatmap
