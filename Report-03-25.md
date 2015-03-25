@@ -7,13 +7,11 @@
 
 # Group Contributions #
 
-- Did fourth meeting with our sponsor
-- Discussed heatmap and its design
-- Discussed which numerical values could be converted into categorical ones
-- Discussed the order of each attribute in GPLOM
-- Discussed the draft specification paper
-- Discussed the bi-weekly report
-- Worked together to update the wiki
+- Did fifth meeting with our sponsor
+- Talked about GPLOM design: how to show a grid, how to link each chart
+- Talked about each implementation and design
+- Talked about any implementation issues that we may need to solve
+- Worked on the report and wikipage together
 
 # Individual Contributions #
 
