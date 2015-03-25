@@ -2,8 +2,8 @@
 
 | Name             | Alone  | Group | Total |
 |:-----------------|-------:|------:|------:|
-| Xi Han           |     22 |     4 |    26 |  
-| Seimei Matsusaki |     22 |     4 |    26 |
+| Xi Han           |     20 |     5 |    25 |  
+| Seimei Matsusaki |     21 |     5 |    26 |
 
 # Group Contributions #
 
@@ -12,14 +12,20 @@
 - Talked about each implementation and design
 - Talked about any implementation issues that we may need to solve
 - Worked on the report together
+- Talked and created questions for user study
 
 # Individual Contributions #
 
 ## Xi Han 
 
-- **7 hr** Implemented heatmap
-- **1.5 hr**  Updated the draft specification report
-- **0.5 hr** Fix color and other issues
+- **1 hr** Fixed tooltip for scatterplot
+- **2 hr** Fixed axis labels for heatmap
+- **4 hr** Created formatted data for heatmap
+- **2 hr** Added tooltip for heatmap
+- **0.5 hr** Applied color brewer for heatmap
+- **2 hr** Fixed category mapping for heatmap
+- **6 hr** Created linking essentials for both scatterplot and heatmap
+- **2.5 hr** Updated website: Data/Navbar/Figures etc.
 
 ## Seimei Matsusaki
 
