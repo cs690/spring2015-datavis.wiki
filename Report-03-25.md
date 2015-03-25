@@ -3,7 +3,7 @@
 | Name             | Alone  | Group | Total |
 |:-----------------|-------:|------:|------:|
 | Xi Han           |     20 |     5 |    25 |  
-| Seimei Matsusaki |     21 |     5 |    26 |
+| Seimei Matsusaki |     20 |     5 |    25 |
 
 # Group Contributions #
 
