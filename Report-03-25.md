@@ -11,7 +11,7 @@
 - Talked about GPLOM design: how to show a grid, how to link each chart
 - Talked about each implementation and design
 - Talked about any implementation issues that we may need to solve
-- Worked on the report and wikipage together
+- Worked on the report together
 
 # Individual Contributions #
 
