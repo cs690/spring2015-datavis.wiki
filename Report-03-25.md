@@ -35,4 +35,5 @@
 - **10 hr** Integrating our charts into GPLOM. This work includes any bug fixes (e.g. coordinate issues of check boxes, selection bugs), modifying any files, and trial and error.
 
 # Discussion #
-We figured out how to represent the linkage among barchart, scattorplot and heatmap
+We discussed many issues on how to show tooltips correctly.
+We talked about the situation that categories may vary, which means we may not have enough space to put it. 
