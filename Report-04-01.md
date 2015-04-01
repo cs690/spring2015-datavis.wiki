@@ -26,7 +26,7 @@
 - **2.5 hr** Wrote bi-weekly report #3
 - **3 hr** Designed, made, editted presentation slides
 - **2 hr** Attempted to make the heatmap have sorting functionality
-- **4 hr** Added to linked sorting functionality to the barchart
+- **4 hr** Added linked sorting functionality to the barchart
 
 
 # Discussion #
