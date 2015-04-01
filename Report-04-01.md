@@ -2,7 +2,7 @@
 
 | Name             | Alone  | Group | Total |
 |:-----------------|-------:|------:|------:|
-| Xi Han           |     10 |     5 |    25 |  
+| Xi Han           |     12 |     + |    12+ |  
 | Seimei Matsusaki |     20 |     5 |    25 |
 
 # Group Contributions #
@@ -16,8 +16,8 @@
 - **3 hr** Updated linking behavior
 - **3 hr** Added customized category
 - **3 hr** Added sorting on heatmap
-- **1.5 hr** Refactoring
-- **0.5 hr** Updated website
+- **2 hr** Refactoring
+- **1 hr** Updated website
 
 ## Seimei Matsusaki
 
