@@ -2,8 +2,8 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     12   |     5 |    17   |  
-| Seimei Matsusaki |     10.5 |     5 |    15.5 |
+| Xi Han           |     12   |     8 |    20   |  
+| Seimei Matsusaki |     11.5 |     8 |    19.5 |
 
 # Group Contributions #
 
@@ -24,7 +24,7 @@
 ## Seimei Matsusaki
 
 - **2.5 hr** Wrote bi-weekly report #3
-- **2 hr** Designed, made, editted presentation slides
+- **3 hr** Designed, made, editted presentation slides
 - **2 hr** Attempted to make the heatmap have sorting functionality
 - **4 hr** Added to linked sorting functionality to the barchart
 
