@@ -51,8 +51,8 @@ Travel_Places:1
 
 
 New values:
-1. Comedy
-2. Entertainment
+1. Comedy  
+2. Entertainment  
 3. Film & Animation
 4. Music
 5. News & Politics
