@@ -10,6 +10,7 @@
 - Did the weekly meeting with the sponsor
 - Discussed how to deal with 'category' attribute
 - Discussed how to keep X/Y axises consistent
+- Created a list of questions with answers
 
 # Individual Contributions #
 
