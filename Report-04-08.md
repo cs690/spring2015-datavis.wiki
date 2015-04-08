@@ -50,12 +50,12 @@ Gadgets_Games:3
 Travel_Places:1
 
 
-New values:
+New values:  
 1. Comedy  
 2. Entertainment  
-3. Film & Animation
-4. Music
-5. News & Politics
-6. People & Blogs
-7. Sports
-8. Others
+3. Film & Animation  
+4. Music  
+5. News & Politics  
+6. People & Blogs  
+7. Sports  
+8. Others  
