@@ -24,10 +24,11 @@
 
 ## Seimei Matsusaki
 
-- **2.5 hr** Wrote bi-weekly report #3
-- **3 hr** Designed, made, editted presentation slides
-- **2 hr** Attempted to make the heatmap have sorting functionality
-- **4 hr** Added linked sorting functionality to the barchart
+- **2.5 hr** Implemented a function to find the maximum value(s) out of the dataset
+- **3 hr** Fixed the decimal point issue
+- **2 hr** Preprocessed the dataset ('category' attribute)
+- **4 hr** Changed the size of GPLOM from 3x3 to 4x4
+- **1 hr** Fixed label issues (e.g., use \u003C)
 
 
 # Discussion #
