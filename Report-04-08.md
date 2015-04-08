@@ -2,8 +2,8 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     9.5   |     8 |    17.5   |  
-| Seimei Matsusaki |     10   |     8 |    19.5 |
+| Xi Han           |     9.5  |     4 |    13.5 |  
+| Seimei Matsusaki |     10   |     4 |    14   |
 
 # Group Contributions #
 
