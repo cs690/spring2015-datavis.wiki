@@ -12,4 +12,7 @@
 
 - Work on information in tooltips.
 
+- Time yourselves, try to make the interviews under 20 or 30 minutes. Think about trimming questions to what will be most actionable of results. Try to place usability questions close to the task/accuracy questions. 
+
+- Bring another iteration of practiced questions and approximation of how long it will take next week, will start user testing after that.
 
