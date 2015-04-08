@@ -30,7 +30,9 @@
 
 
 # Discussion #
-How to show values of 'category' attribute?  
+How to show values of 'category' attribute in charts?  
+Currently, we use integers instead of original values since space is very limited.  
+  
 We narrowed the 12 values down to 8:  
 
 Original values (Numbers represent the frequency of each value in the dataset):  
