@@ -28,7 +28,7 @@
 - **3 hr** Fixed the decimal point issue
 - **2 hr** Preprocessed the dataset ('category' attribute)
 - **4 hr** Changed the size of GPLOM from 3x3 to 4x4
-- **1 hr** Fixed label issues (e.g., use \u003C)
+- **1 hr** Fixed label issues (e.g., use \u003C instead of < )
 
 
 # Discussion #
