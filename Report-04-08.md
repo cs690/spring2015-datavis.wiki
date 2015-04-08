@@ -30,26 +30,25 @@
 
 
 # Discussion #
-How to show values of 'category' attribute?
-We narrowed the 12 values down to 8:
+How to show values of 'category' attribute?  
+We narrowed the 12 values down to 8:  
 
-Original values (Numbers represent the frequency of each value in the dataset):
-Sports: 11
-Film_Animation:34
-News_Politics:15
-Entertainment:31
-Comedy:25
-Music:32
-People_Blogs:36
-
-/* The following values were grouped together as 'Others' */
-Howto_DIY:6
-Pets_Animals:7
-Autos_Vehicles:1
-Gadgets_Games:3
-Travel_Places:1
-
-
+Original values (Numbers represent the frequency of each value in the dataset):  
+Sports: 11  
+Film_Animation:34  
+News_Politics:15  
+Entertainment:31  
+Comedy:25  
+Music:32  
+People_Blogs:36  
+  
+/* The following values were grouped together as 'Others' */  
+Howto_DIY: 6  
+Pets_Animals: 7  
+Autos_Vehicles: 1  
+Gadgets_Games: 3  
+Travel_Places: 1  
+  
 New values:  
 1. Comedy  
 2. Entertainment  
