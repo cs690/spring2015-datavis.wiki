@@ -2,7 +2,7 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     12   |     8 |    20   |  
+| Xi Han           |     9.5   |     8 |    17.5   |  
 | Seimei Matsusaki |     10   |     8 |    19.5 |
 
 # Group Contributions #
@@ -16,11 +16,12 @@
 
 ## Xi Han 
 
-- **3 hr** Updated linking behavior
-- **3 hr** Added customized category
-- **3 hr** Added sorting on heatmap
-- **2 hr** Refactoring
-- **1 hr** Updated website
+- **0.5 hr** Fixed context of tooltip
+- **0.5 hr** Added customized axis label for scatterplot
+- **2 hr** Added updateAxis() for scatterplot
+- **2 hr** Fixed sorting functionality
+- **2.5 hr** Fixed hover functionality
+- **2 hr** Updated website and add extra functionality
 
 ## Seimei Matsusaki
 
