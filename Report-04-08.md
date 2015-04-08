@@ -30,7 +30,7 @@
 - **2 hr** Changed the size of GPLOM from 3x3 to 4x4
 - **1 hr** Fixed label issues (e.g., use \u2265 instead of <= )
 - **1 hr** Modified the design of barcharts
-- **3 hr** Bug fixes
+- **3 hr** Bug fix & Tweaks
 
 
 # Discussion #
