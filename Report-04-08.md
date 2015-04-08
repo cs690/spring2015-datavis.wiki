@@ -1,0 +1,61 @@
+# Hour Summary #
+
+| Name             | Alone    | Group | Total   |
+|:-----------------|---------:|------:|--------:|
+| Xi Han           |     12   |     8 |    20   |  
+| Seimei Matsusaki |     11.5 |     8 |    19.5 |
+
+# Group Contributions #
+
+- Did the weekly meeting with the sponsor
+- Discussed how to deal with 'category' attribute
+- Discussed how to keep X/Y axises consistent
+
+# Individual Contributions #
+
+## Xi Han 
+
+- **3 hr** Updated linking behavior
+- **3 hr** Added customized category
+- **3 hr** Added sorting on heatmap
+- **2 hr** Refactoring
+- **1 hr** Updated website
+
+## Seimei Matsusaki
+
+- **2.5 hr** Wrote bi-weekly report #3
+- **3 hr** Designed, made, editted presentation slides
+- **2 hr** Attempted to make the heatmap have sorting functionality
+- **4 hr** Added linked sorting functionality to the barchart
+
+
+# Discussion #
+How to show values of 'category' attribute?
+We narrowed the 12 values down to 8:
+
+Original values (Numbers represent the frequency of each value in the dataset):
+Sports: 11
+Film_Animation:34
+News_Politics:15
+Entertainment:31
+Comedy:25
+Music:32
+People_Blogs:36
+
+/* The following values were grouped together as 'Others' */
+Howto_DIY:6
+Pets_Animals:7
+Autos_Vehicles:1
+Gadgets_Games:3
+Travel_Places:1
+
+
+New values:
+1. Comedy
+2. Entertainment
+3. Film & Animation
+4. Music
+5. News & Politics
+6. People & Blogs
+7. Sports
+8. Others
