@@ -24,10 +24,10 @@
 
 ## Seimei Matsusaki
 
-- **2.0 hr** Implemented a function to find the maximum value(s) out of the dataset
+- **2 hr** Implemented a function to find the maximum value(s) out of the dataset
 - **0.5 hr** Fixed the decimal point issue
 - **0.5 hr** Preprocessed the dataset ('category' attribute)
-- **2.0 hr** Changed the size of GPLOM from 3x3 to 4x4
+- **2 hr** Changed the size of GPLOM from 3x3 to 4x4
 - **1 hr** Fixed label issues (e.g., use \u2265 instead of <= )
 - **1 hr** Modified the design of barcharts
 - **3 hr** Bug fixes
