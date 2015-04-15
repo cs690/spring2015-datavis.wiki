@@ -29,4 +29,7 @@
 
 - Rename "Rate" to "Stars", make it clear in labels when dealing with average versus total.
 
-- Choose 4 variables or move to a 5 by 5 GPLOM. Check paper for the pairs that you should have. 
+- Choose 4 variables or move to a 5 by 5 GPLOM. Check paper for the pairs that you should have. Variables so far look like:
+  - Categorial Variables: Total Views, Category, and Average Stars
+  - Continuous Variables: Total Comments per Video, Total Ratings per Video, Average Length
+  - Other: You could make average stars continuous, and make use of age if you wanted. 
