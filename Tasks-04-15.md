@@ -1,4 +1,4 @@
-- Make sure [Data](http://cs690.github.io/spring2015-datavis/data.html) page is up to date.
+- Make sure [Data](http://cs690.github.io/spring2015-datavis/data.html) page is up to date and link to original dataset.
 
 - Reduce borders drawn in GPLOM.
 
