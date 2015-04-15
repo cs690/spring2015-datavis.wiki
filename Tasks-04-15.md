@@ -26,3 +26,7 @@
   - <https://vis4.net/blog/posts/avoid-equidistant-hsv-colors/>
 
 - Try to get 5 responses using the current question list. Track how long the entire study took per person (from start to finish).
+
+- Rename "Rate" to "Stars", make it clear in labels when dealing with average versus total.
+
+- Choose 4 variables or move to a 5 by 5 GPLOM. Check paper for the pairs that you should have. 
