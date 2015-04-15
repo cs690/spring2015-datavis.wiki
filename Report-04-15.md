@@ -16,7 +16,7 @@
 ## Xi Han 
 
 - **3 hr** Fixed position of tooltips
-- **2 hr** Added rotated label for axis (removed temporarily for the design change)
+- **2 hr** Added rotated label for axis in both svg and css ways (removed temporarily for the design change)
 - **2 hr** Added functionality for axis display
 - **1.5 hr** Ask a friend to work on the user study to evaluate time and difficulty
 - **1 hr** Organize questions of the user study
