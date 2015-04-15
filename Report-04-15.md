@@ -2,7 +2,7 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     9.5  |     2 |    13.5 |  
+| Xi Han           |     11  |     2 |    13 |  
 | Seimei Matsusaki |     11   |     2 |    13   |
 
 # Group Contributions #
@@ -15,12 +15,13 @@
 
 ## Xi Han 
 
-- **0.5 hr** Fixed context of tooltip
-- **0.5 hr** Added customized axis label for scatterplot
-- **2 hr** Added updateAxis() for scatterplot
-- **2 hr** Fixed sorting functionality
-- **2.5 hr** Fixed hover functionality
-- **2 hr** Updated website and add extra functionality
+- **3 hr** Fixed position of tooltips
+- **2 hr** Added rotated label for axis (removed temporarily for the design change)
+- **2 hr** Added functionality for axis display
+- **1.5 hr** Ask a friend to work on the user study to evaluate time and difficulty
+- **1 hr** Organize questions of the user study
+- **0.5 hr** Fixed margins
+- **1 hr** Combine our code together
 
 ## Seimei Matsusaki
 
