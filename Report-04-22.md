@@ -2,8 +2,8 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     10   |     2 |      12 |  
-| Seimei Matsusaki |     11   |     2 |      12 |
+| Xi Han           |     11   |     3 |      14 |  
+| Seimei Matsusaki |     11   |     3 |      14 |
 
 # Group Contributions #
 
@@ -16,13 +16,14 @@
 
 ## Xi Han 
 
-- **3 hr** Fixed position of tooltips
-- **2 hr** Added rotated label for axis in both svg and css ways (removed temporarily for the design change)
-- **2 hr** Added functionality for axis display
-- **1.5 hr** Ask a friend to work on the user study to evaluate time and difficulty
-- **1 hr** Organize questions of the user study
-- **0.5 hr** Fixed margins
-- **1 hr** Combine our code together
+- **2 hr** Held user study
+- **3 hr** Added two single rectangles for heatmap selection
+- **1 hr** Added stroke linking to the legends
+- **0.5 hr** Updated website
+- **1 hr** Changed color for bar and scatter, add highlighted color for scatter
+- **0.5 hr** Updated tooltip labels
+- **1.5 hr** Added reusable tooltip
+- **1.5 hr** Removed white rect for empty cells on heatmap
 
 ## Seimei Matsusaki
 
