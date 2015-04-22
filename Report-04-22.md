@@ -3,7 +3,7 @@
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
 | Xi Han           |     10   |     2 |      12 |  
-| Seimei Matsusaki |     10   |     2 |      12 |
+| Seimei Matsusaki |     11   |     2 |      12 |
 
 # Group Contributions #
 
@@ -27,7 +27,7 @@
 ## Seimei Matsusaki
 
 - **4 hr** Wrote Bi-weekly Report
-- **4 hr** Extended the size of the grid from 4x4 to 5x5, fixing bugs
+- **5 hr** Extended the size of the grid from 4x4 to 5x5, fixing bugs
 - **1 hr** Tried to fix color issues of the barchart and scatterplot
 - **1 hr** Refactored code little
 
