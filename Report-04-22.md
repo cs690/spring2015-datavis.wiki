@@ -2,7 +2,7 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     11   |     3 |      14 |  
+| Xi Han           |     10.5   |     3 |      13.5 |  
 | Seimei Matsusaki |     11   |     3 |      14 |
 
 # Group Contributions #
@@ -20,7 +20,7 @@
 - **3 hr** Added two single rectangles for heatmap selection
 - **1 hr** Added stroke linking to the legends
 - **0.5 hr** Updated website
-- **1 hr** Changed color for bar and scatter, add highlighted color for scatter
+- **0.5 hr** Changed color for bar and scatter, add highlighted color for scatter
 - **0.5 hr** Updated tooltip labels
 - **1.5 hr** Added reusable tooltip
 - **1.5 hr** Removed white rect for empty cells on heatmap
