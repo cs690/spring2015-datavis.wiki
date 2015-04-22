@@ -2,13 +2,14 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     11   |     2 |      13 |  
+| Xi Han           |     10   |     2 |      12 |  
 | Seimei Matsusaki |     11   |     2 |      13 |
 
 # Group Contributions #
 
 - Did the weekly meeting with the sponsor
-- Discussed how to do the user study
+- Discussed how to conduct the user study
+- Conducted the user study with 5 people
 - Discussed issues about tasks (e.g., colors)
 
 # Individual Contributions #
@@ -25,8 +26,11 @@
 
 ## Seimei Matsusaki
 
-- **4 hr** Implemented reusable function to draw color legends on
-- **7 hr** Implemented reusable function to draw X/Y Axis on svgs
+- **4 hr** Wrote Bi-weekly Report
+- **4 hr** Extended the size of the grid from 4x4 to 5x5, fixing bugs
+- **1 hr** Tried to fix color issues of the barchart and scatterplot
+- **1 hr** Refactored code little
+
 
 
 # Discussion #
@@ -36,10 +40,10 @@ Two main points that we found are as follows:
 1. Many users did not understand or misunderstood what variables/questions meant  
 2. Many users did not know charts (not only heatmap, but also scatterplot)  
   
-We concluded that it was not meaningful for us to calculate the accuracy or efficiency in this situation.  
-If time is allowed, we will modify our test and do it again soon.  
+We concluded that it was not meaningful for us to calculate the accuracy or efficiency in this situation. If time is allowed, we will modify our test and do it again soon.  
   
 Finally, what users wanted are summarized as the following three:  
 1. Search  
 2. Metadata (i.e. additional information)   
 3. Interaction for boxes  
+  
