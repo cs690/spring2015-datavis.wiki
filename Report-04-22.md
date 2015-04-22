@@ -31,13 +31,13 @@
 
 # Discussion #
 The result of the user study was different from what we expected.  
-Two main points that we found are as follows:  
+Two main points that we found are as follows:    
 1. Many users did not understand or misunderstood what variables/questions meant  
 2. Many users did not know charts (not only heatmap, but also scatterplot)  
 We concluded that it was not meaningful for us to calculate the accuracy or efficiency in this situation.  
 If time is allowed, we will modify our test and do it again soon.  
-
+  
 Finally, what users wanted are summarized as the following three:  
 1. Search  
-2. Metadata (i.e. additional information) 
+2. Metadata (i.e. additional information)   
 3. Interaction for boxes  
