@@ -6,11 +6,11 @@
 
 - [ ] Revisit the "Home" page. For example, ``This project visualizes the YouTube dataset available at Simon Fraser University.'' 
 
-** Your website AND your visualizations should be pixel perfect. CARE ABOUT EVERY DETAIL. **
+**Your website AND your visualizations should be pixel perfect.**
 
 - [ ] Is it possible to get the y-axis labels a little bit closer to the grid?
 
-- [ ] *What is the story? What did you learn? Find somewhere to discuss this on your website.*
+- [ ] **What is the story? What did you learn? Find somewhere to discuss this on your website.**
 
 - [ ] Is "Length" also an average?
 
