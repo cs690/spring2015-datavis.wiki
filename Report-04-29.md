@@ -21,7 +21,7 @@
 ## Seimei Matsusaki
 
 - **0.5 hr** Small changes for barcharts (e.g. no edges when heighlighted)
-- **2 hr** Added UIKit notification functionality
+- **3 hr** Added UIKit notification functionality
 - **2.5 hr** Fixed X/Y axises, category labels, and legends for categories
 
 
