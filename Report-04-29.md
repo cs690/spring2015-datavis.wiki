@@ -2,7 +2,7 @@
 
 | Name             | Alone    | Group | Total   |
 |:-----------------|---------:|------:|--------:|
-| Xi Han           |     10.5 |     3 |    13.5 |  
+| Xi Han           |     8    |     2 |    10 |  
 | Seimei Matsusaki |     9    |     2 |      11 |
 
 # Group Contributions #
@@ -16,7 +16,10 @@
 
 ## Xi Han 
 
-- **2 hr** Held user study
+- **2 hr** Made color consistent
+- **4 hr** Implemented a new way to draw selection rect on heatmap and fixed linking for three charts
+- **1 hr** Added more information on tooltip of the heatmap
+- **1 hr** Fixed highlighting on category legend
 
 ## Seimei Matsusaki
 
