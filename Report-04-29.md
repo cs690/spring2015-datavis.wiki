@@ -1,9 +1,9 @@
 # Hour Summary #
 
-| Name             | Alone    | Group | Total   |
-|:-----------------|---------:|------:|--------:|
-| Xi Han           |     8    |     2 |    10 |  
-| Seimei Matsusaki |     9    |     2 |      11 |
+| Name             | Alone    | Group | Total     |
+|:-----------------|---------:|------:|----------:|
+| Xi Han           |     8    |     2 |      10   |  
+| Seimei Matsusaki |     8.5  |     2 |      10.5 |
 
 # Group Contributions #
 
