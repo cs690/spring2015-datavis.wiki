@@ -3,12 +3,13 @@
 | Name             | Alone    | Group | Total     |
 |:-----------------|---------:|------:|----------:|
 | Xi Han           |     8    |     2 |      10   |  
-| Seimei Matsusaki |     8.5  |     2 |      10.5 |
+| Seimei Matsusaki |     8    |     2 |      10   |
 
 # Group Contributions #
 
 - Did the weekly meeting with the sponsor
-- Discussed colors and schemes
+- Discussed color legend for heatmap, and how to pass values to objects
+- Discussed what we found from the dataset, using our visualization
 - Worked together to write up the weekly report
 
 # Individual Contributions #
@@ -25,7 +26,7 @@
 - **1.5 hr** Attended Visualization talk on 4/30
 - **3.5 hr** Edit English in the website and wrote a story (paragraph) 
 - **1 hr** Small design fix (e.g., showing stars instead of numbers)
-- **2.0 hr** Modified a function to draw a color legend for heatmap
+- **2 hr** Modified a function to draw a color legend for heatmap
 
 
 
