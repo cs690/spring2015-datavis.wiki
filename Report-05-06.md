@@ -2,7 +2,7 @@
 
 | Name             | Alone    | Group | Total     |
 |:-----------------|---------:|------:|----------:|
-| Xi Han           |     8    |     2 |      10   |  
+| Xi Han           |     8.5    |     2 |      10.5   |  
 | Seimei Matsusaki |     8    |     2 |      10   |
 
 # Group Contributions #
@@ -16,10 +16,13 @@
 
 ## Xi Han 
 
-- **2 hr** Made color consistent
-- **4 hr** Implemented a new way to draw selection rect on heatmap and fixed linking for three charts
-- **1 hr** Added more information on tooltip of the heatmap
-- **1 hr** Fixed highlighting on category legend
+- **2 hr** Made highlighting behavior consistent
+- **2 hr** Added linking to the category legend
+- **2 hr** Changed color representation on heatmap using threshold
+- **1 hr** Changed stars representation on tooltips
+- **1 hr** Added linking to the actual video
+- **0.5 hr** Updated website
+
 
 ## Seimei Matsusaki
 
