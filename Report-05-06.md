@@ -22,6 +22,7 @@
 - **1 hr** Changed stars representation on tooltips
 - **1 hr** Added linking to the actual video
 - **0.5 hr** Updated website
+- **0.5 hr** Added sticky tooltips on scatterplot to show video link
 
 
 ## Seimei Matsusaki
