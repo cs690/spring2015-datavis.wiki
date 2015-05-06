@@ -18,7 +18,7 @@
 
 - **2 hr** Made highlighting behavior consistent
 - **2 hr** Added linking to the category legend
-- **2 hr** Changed color representation on heatmap using threshold
+- **1.5 hr** Changed color representation on heatmap using threshold
 - **1 hr** Changed stars representation on tooltips
 - **1 hr** Added linking to the actual video
 - **0.5 hr** Updated website
