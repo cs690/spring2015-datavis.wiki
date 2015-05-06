@@ -14,6 +14,7 @@
 
 - Color legend needs to be fixed. 
 
+- Create an animated GIF showing usage, that can be tweeted out. 
 - Add something on the GPLOM page about how to use the visualization. 
 
 - Add category name to tooltip.
