@@ -27,7 +27,7 @@
 ## Seimei Matsusaki
 
 - **1.5 hr** Attended Visualization talk on 4/30
-- **4 hr** Edit English in the website, wrote a story (paragraph) and brief explanation of the visualization
+- **4 hr** Edit English and HTML in the website, wrote a story (paragraph) and brief explanation of the visualization
 - **1 hr** Small design fix (e.g., showing stars instead of numbers)
 - **2 hr** Modified a function to draw a color legend for heatmap
 
