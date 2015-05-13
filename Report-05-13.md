@@ -2,8 +2,8 @@
 
 | Name             | Alone    | Group | Total     |
 |:-----------------|---------:|------:|----------:|
-| Xi Han           |     8.5    |     5 |      10.5   |  
-| Seimei Matsusaki |     3.0    |     5 |      8.0   |
+| Xi Han           |     4    |     5 |      9   |  
+| Seimei Matsusaki |     4    |     5 |      9   |
 
 # Group Contributions #
 
@@ -17,14 +17,13 @@
 
 ## Xi Han 
 
-- **2 hr** Made highlighting behavior consistent
-- **2 hr** Added linking to the category legend
-
+- **1 hr** Mapped category information into actual category name on tooltips
+- **3 hr** Polished Website (12 commits)
 
 ## Seimei Matsusaki
 
-- **0.5 hr** Made an animated GIF
-- **1.0 hr** Fixed typos, edited some text and html, and deleted unnecessary code
-- **1.5 hr** Added an accordion to show images in Data page.
+- **1 hr** Made an animated GIF
+- **1 hr** Fixed typos, edited some text and html, and deleted unnecessary code
+- **2 hr** Added an accordion to show images in Data page.
 
 # Discussion #
