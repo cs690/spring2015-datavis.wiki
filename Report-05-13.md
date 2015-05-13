@@ -22,7 +22,7 @@
 
 ## Seimei Matsusaki
 
-- **1 hr** Made an animated GIF
+- **1 hr** Made, editted an animated GIF
 - **1 hr** Fixed typos, edited some text and html, and deleted unnecessary code
 - **2 hr** Added an accordion to show images in Data page.
 
