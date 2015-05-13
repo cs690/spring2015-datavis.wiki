@@ -25,6 +25,6 @@
 
 - **0.5 hr** Made an animated GIF
 - **1.0 hr** Fixed typos, edited some text and html, and deleted unnecessary code
-- ** 1.5 hr** Added an accordion to show images in Data page.
+- **1.5 hr** Added an accordion to show images in Data page.
 
 # Discussion #
