@@ -16,7 +16,7 @@ Please plan to spend approximately 10 to 20 hours total per week on this course.
 | Week 04 | [[Report 02/18|Report-02-18]] &bull; [[Tasks|Tasks-02-18]] | Decide on Data or Paper |
 | Week 05 | [[Report 02/25|Report-02-25]] &bull; [[Tasks|Tasks-02-25]] | Finish Scatterplot and Barchart  |
 | Week 06 | [[Report 03/04|Report-03-04]] &bull; [[Tasks|Tasks-03-04]] | ... |
-| Week 07 | [[Report 03/11|Report-03-11]] &bull; [[Tasks|Tasks-03-11]] | Finalize Prototype? |
+| Week 07 | [[Report 03/11|Report-03-11]] &bull; [[Tasks|Tasks-03-11]] | Finish Heatmap |
 | Week 08 | ~~Report 03/18~~ &bull; ~~Tasks~~                          | **Spring Break** |
 | Week 09 | [[Report 03/25|Report-03-25]] &bull; [[Tasks|Tasks-03-25]] | Begin User Testing     |
 | Week 10 | [[Report 04/01|Report-04-01]] &bull; [[Tasks|Tasks-04-01]] | ... |
