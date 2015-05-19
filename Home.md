@@ -19,7 +19,7 @@ Please plan to spend approximately 10 to 20 hours total per week on this course.
 | Week 07 | [[Report 03/11|Report-03-11]] &bull; [[Tasks|Tasks-03-11]] | Finish Heatmap |
 | Week 08 | ~~Report 03/18~~ &bull; ~~Tasks~~                          | **Spring Break** |
 | Week 09 | [[Report 03/25|Report-03-25]] &bull; [[Tasks|Tasks-03-25]] | Create GPLOM Prototype |
-| Week 10 | [[Report 04/01|Report-04-01]] &bull; [[Tasks|Tasks-04-01]] | ... |
+| Week 10 | [[Report 04/01|Report-04-01]] &bull; [[Tasks|Tasks-04-01]] | Add Sorting |
 | Week 11 | [[Report 04/08|Report-04-08]] &bull; [[Tasks|Tasks-04-08]] | ... |
 | Week 12 | [[Report 04/15|Report-04-15]] &bull; [[Tasks|Tasks-04-15]] | ...   |
 | Week 13 | [[Report 04/22|Report-04-22]] &bull; [[Tasks|Tasks-04-22]] | Conclude User Testing |
