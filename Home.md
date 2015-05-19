@@ -14,7 +14,7 @@ Please plan to spend approximately 10 to 20 hours total per week on this course.
 | Week 02 | ~~Report 02/04~~ &bull; ~~Tasks~~ | *Determine Projects and Teams* |
 | Week 03 | [[Report 02/11|Report-02-11]] &bull; [[Tasks|Tasks 02-11]] | **First Meeting** |
 | Week 04 | [[Report 02/18|Report-02-18]] &bull; [[Tasks|Tasks-02-18]] | Decide on Data or Paper |
-| Week 05 | [[Report 02/25|Report-02-25]] &bull; [[Tasks|Tasks-02-25]] | ... |
+| Week 05 | [[Report 02/25|Report-02-25]] &bull; [[Tasks|Tasks-02-25]] | Finish Scatterplot and Barchart  |
 | Week 06 | [[Report 03/04|Report-03-04]] &bull; [[Tasks|Tasks-03-04]] | ... |
 | Week 07 | [[Report 03/11|Report-03-11]] &bull; [[Tasks|Tasks-03-11]] | Finalize Prototype? |
 | Week 08 | ~~Report 03/18~~ &bull; ~~Tasks~~                          | **Spring Break** |
