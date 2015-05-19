@@ -21,8 +21,8 @@ Please plan to spend approximately 10 to 20 hours total per week on this course.
 | Week 09 | [[Report 03/25|Report-03-25]] &bull; [[Tasks|Tasks-03-25]] | Begin User Testing     |
 | Week 10 | [[Report 04/01|Report-04-01]] &bull; [[Tasks|Tasks-04-01]] | ... |
 | Week 11 | [[Report 04/08|Report-04-08]] &bull; [[Tasks|Tasks-04-08]] | ... |
-| Week 12 | [[Report 04/15|Report-04-15]] &bull; [[Tasks|Tasks-04-15]] | Conclude User Testing   |
-| Week 13 | [[Report 04/22|Report-04-22]] &bull; [[Tasks|Tasks-04-22]] | Finalize Visualizations |
+| Week 12 | [[Report 04/15|Report-04-15]] &bull; [[Tasks|Tasks-04-15]] | ...   |
+| Week 13 | [[Report 04/22|Report-04-22]] &bull; [[Tasks|Tasks-04-22]] | Conclude User Testing |
 | Week 14 | [[Report 04/29|Report-04-29]] &bull; [[Tasks|Tasks-04-29]] | Finalize Visualizations |
 | Week 15 | [[Report 05/06|Report-05-06]] &bull; [[Tasks|Tasks-05-06]] | Final Presentations?    |
 | Week 16 | [[Report 05/13|Report-05-13]] &bull; [[Tasks|Tasks-05-13]] | Work on Final Report    |
